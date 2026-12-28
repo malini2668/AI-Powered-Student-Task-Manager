@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AI Student Task Manager</h1>
+        <p>Organize your tasks. Manage your time. Study smarter.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="task-section">
+            <h2>My Tasks</h2>
+
+            <form id="taskForm">
+                <input type="text" id="taskTitle"
+                    placeholder="Enter task title" required>
+
+                <input type="date" id="taskDate" required>
+
+                <select id="taskPriority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+            </form>
+
+            <div id="taskList"></div>
+        </section>
+
+        <section class="ai-section">
+            <h2>AI Assistant</h2>
+
+            <div class="ai-card">
+                <h3>Assignment Breakdown</h3>
+                <p>Convert your assignment into smaller steps.</p>
+
+                <input type="text" id="assignmentInput"
+                    placeholder="Enter assignment title">
+
+                <button id="breakdownBtn">
+                    Break Assignment
+                </button>
+
+                <div id="breakdownResult"></div>
+            </div>
+
+            <div class="ai-card">
+                <h3>Smart Task Prioritization</h3>
+                <p>Let Gemini suggest the order of your tasks.</p>
+
+                <button id="prioritizeBtn">
+                    Prioritize My Tasks
+                </button>
+
+                <div id="priorityResult"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>AI-Powered Student Task Manager © 2026</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
